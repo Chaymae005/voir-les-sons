@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+__pycache__/
+backend/test_scene.png
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Divers
+.vscode/
+*.log
+
+video/
+*.pkl

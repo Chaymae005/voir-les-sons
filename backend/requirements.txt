@@ -1,0 +1,14 @@
+# Moteur : mêmes versions que dans Colab (pour recharger le modèle sans problème)
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==3.4.1
+librosa==0.11.0
+scikit-image==0.25.2
+matplotlib==3.10.0
+joblib==1.6.0
+soundfile
+
+# API
+fastapi
+uvicorn[standard]
+python-multipart
